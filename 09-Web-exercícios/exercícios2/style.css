@@ -1,0 +1,16 @@
+td {
+  border: 1px solid black;
+  padding: 30px;
+  vertical-align: top;
+  cursor: pointer;
+}
+
+/* Hover linha */
+tr:hover {
+  background-color: yellow;
+}
+
+/* Hover coluna */
+td:hover {
+  background-color: orange;
+}

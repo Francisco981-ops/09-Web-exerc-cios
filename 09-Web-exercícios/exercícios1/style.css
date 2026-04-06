@@ -1,0 +1,27 @@
+table {
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid black;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Hover na linha */
+tr:hover {
+  background-color: #ffffff !important;
+  color: #FF4500;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Linhas pares e ímpares */
+tr:nth-child(even) {
+  background-color: #8b9dc3;
+}
+
+tr:nth-child(odd) {
+  background-color: #dfe3ee;
+}
